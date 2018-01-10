@@ -93,3 +93,63 @@
 > Clear the list of biomes that depends on the block drops.
 
 ***
+### /bd drop add `<item id> <metadata>`
+> Adds the drop to the block's drop list. The first argument `item id` supports any item (example `minecraft:iron_ingot`). The metadata is the metadata of the item. Metadata number has to be a specific number. Also you must select the block first before adding drops to it.
+
+***
+### /bd drop remove
+> Removes the drop from the block's drop list. You must select the drop first by either clicking on the item from the `/bd drop` list or by manually `/bd drop select` selecting it.
+
+***
+### /bd drop clear
+> Clears all the drops from the block's drop list.
+
+***
+### /bd drop dupe `<item id> <metadata>`
+> Duplicates the selected drop to a new drop. Uses the same argument as `/bd drop add` command. This command is useful if you have different drops that behave the same or have similar chances/quantity.
+
+***
+### /bd drop get `[fortunechance\fortunequantity]`
+> Gets some of the properties of the drop.
+
+***
+### /bd drop set `<key> <value> [values...]`
+> Sets some of the properties of the drop. Tip: Use the tab-completion to auto-fill the property.
+
+***
+### /bd drop select
+> Selects a drop to later edit the settings or just remove it. You can use the command `/bd` to check for the currently selected drop.
+
+***
+### /bd drop tool
+> Get the list of all the tools that depends on the drop. Depending on if `toolblacklist` is true/false, the list will be used as either a blacklist or a whitelist for the drop.
+
+***
+### /bd drop biome
+> Get the list of all the biomes that depends on the drop. Depending on if `biomeblacklist` is true/false, the list will be used as either a blacklist or a whitelist for the drop.
+
+***
+### /bd drop tool add `<item id> <metadata>`
+> Add a tool to the list of tools that depends on the drop. The `item id` can be any item id in the game including tools where as the metadata is the damage value of the item. The metadata can be a number to be specific or can be `*` for a wildcard so that it supports all the metadata of that item.
+
+***
+### /bd drop tool remove `<item id> <metadata>`
+> Removes the tool from the list of tools that depends on the block. The `item id` must already exists.
+
+***
+### /bd drop tool clear
+> Clear the list of tools that depends on the drop.
+
+***
+### /bd drop biome add `<biome id>`
+> Add a biome to the list of biomes that depends on the drop. The `biome id` can be any biome id in the game including modded biomes.
+
+***
+### /bd drop biome remove `<biome id>`
+> Removes the biome from the list of biomes that depends on the drop. The `biome id` must already exists.
+
+***
+### /bd drop biome clear
+> Clear the list of biomes that depends on the drop.
+
+***
