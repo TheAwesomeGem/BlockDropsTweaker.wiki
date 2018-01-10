@@ -53,8 +53,43 @@
 > Gets some of the properties of the block drop settings.
 
 ***
-### /bd block set [key] [value]
+### /bd block set <key> <value> [values...]
 > Sets some of the properties of the block drop settings. Tip: Use the tab-completion to auto-fill the property.
 
 ***
- 
+### /bd block select
+> Selects a block to later edit the settings or just remove it. You can use the command `/bd` to check for the currently selected block.
+
+***
+### /bd block tool
+> Get the list of all the tools that depends on the block drops. Depending on if `toolblacklist` is true/false, the list will be used as either a blacklist or a whitelist for all the drops on the block.
+
+***
+### /bd block biome
+> Get the list of all the biomes that depends on the block drops. Depending on if `biomeblacklist` is true/false, the list will be used as either a blacklist or a whitelist for all the drops on the block.
+
+***
+### /bd block tool add <item id> <metadata>
+> Add a tool to the list of tools that depends on the block drops. The `item id` can be any item id in the game including tools where as the metadata is the damage value of the item. The metadata can be a number to be specific or can be `*` for a wildcard so that it supports all the metadata of that item.
+
+***
+### /bd block tool remove <item id> <metadata>
+> Removes the tool from the list of tools that depends on the block drops. The `item id` must already exists.
+
+***
+### /bd block tool clear
+> Clear the list of tools that depends on the block drops.
+
+***
+### /bd block biome add <biome id>
+> Add a biome to the list of biomes that depends on the block drops. The `biome id` can be any biome id in the game including modded biomes.
+
+***
+### /bd block biome remove <biome id>
+> Removes the biome from the list of biomes that depends on the block drops. The `biome id` must already exists.
+
+***
+### /bd block biome clear
+> Clear the list of biomes that depends on the block drops.
+
+***
