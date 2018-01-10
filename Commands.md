@@ -46,5 +46,15 @@
 
 ***
 ### /bd block dupe <block id> <metadata>
-> Duplicates the selected block drop settings to a new block. Uses the same argument as `/bd block add` command. This command is useful if you had different blocks that behaved the same or had similar drops.
+> Duplicates the selected block drop settings to a new block. Uses the same argument as `/bd block add` command. This command is useful if you have different blocks that behave the same or have similar drops.
+
+***
+### /bd block get [fortunechance]
+> Gets some of the properties of the block drop settings.
+
+***
+### /bd block set [key] [value]
+> Sets some of the properties of the block drop settings. Tip: Use the tab-completion to auto-fill the property.
+
+***
  
