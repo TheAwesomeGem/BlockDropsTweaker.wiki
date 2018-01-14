@@ -93,6 +93,18 @@
 > Clear the list of biomes that depends on the block drops.
 
 ***
+### /bd block gamestage add `<gamestage>`
+> Add a gamestage to the list of gamestages that depends on the block drops. The `gamestage` can be any game stage.
+
+***
+### /bd block gamestage remove `<gamestage>`
+> Removes the gamestage from the list of gamestages that depends on the block drops. The `gamestage` must already exists.
+
+***
+### /bd block gamestage clear
+> Clear the list of gamestages that depends on the block drops.
+
+***
 ### /bd drop add `<item id> <metadata>`
 > Adds the drop to the block's drop list. The first argument `item id` supports any item (example `minecraft:iron_ingot`). The metadata is the metadata of the item. Metadata number has to be a specific number. Also you must select the block first before adding drops to it.
 
