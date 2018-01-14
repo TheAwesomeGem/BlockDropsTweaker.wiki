@@ -2,6 +2,7 @@
 
 * Arguments: `[argument]` is optional where as `<argument>` is required
 * Tab Completion: Almost all argument can be tab-completed. It saves time so do it!
+* Note: I didn't have time to document all the different commands as some are self-explanatory. Use the tab-key to check all the sub commands please.
 
 ***
 
